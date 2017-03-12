@@ -1,1 +1,1 @@
-Вижте ппоследна версия на книгата в нейния сайт: https://csharp-book.softuni.bg
+Вижте последна версия на книгата в нейния сайт: https://csharp-book.softuni.bg.
